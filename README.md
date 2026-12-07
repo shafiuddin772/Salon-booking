@@ -11,8 +11,6 @@ The backend is built using **Java and Spring Boot microservices**, with **Spring
 ### 👤 User Features
 
 * User registration and login
-* Password encryption using BCrypt
-* JWT-based authentication
 * Protected user profile
 * Browse available salons
 * Search salons by name
@@ -99,12 +97,8 @@ The backend is built using **Java and Spring Boot microservices**, with **Spring
 * Spring Web
 * Spring Data JPA
 * Hibernate
-* Spring Cloud Gateway
 * Spring Cloud Netflix Eureka
-* Spring Cloud LoadBalancer
 * Spring Security
-* JWT
-* BCrypt
 * Lombok
 * Gradle
 
